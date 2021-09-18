@@ -1,0 +1,1 @@
+Why have a wiki of a wiki
